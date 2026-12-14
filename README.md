@@ -4,7 +4,7 @@
 ### 💻 Aspiring IT Professional | Programmer | Database Enthusiast
 
 <p align="center">
-  <img src="./profile.jpg" width="180" style="border-radius: 50%;" alt="Juan Dela Cruz">
+  <img src="./kk.jpg" width="180" style="border-radius: 50%;" alt="Miah Bless Penoliar">
 </p>
 
 <h1 align="center">Hi there, I'm Juan Dela Cruz! 👋</h1>
