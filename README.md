@@ -1,13 +1,13 @@
 
 # Hi there, I'm Miah Bless Penoliar! 👋
 
-### 💻 Aspiring IT Professional | Programmer | Database Enthusiast
+
 
 <p align="center">
   <img src="./kk.jpg" width="180" style="border-radius: 50%;" alt="Miah Bless Penoliar">
 </p>
 
-<h1 align="center">Hi there, I'm Juan Dela Cruz! 👋</h1>
+<h1 align="center">Hi there, I'm Miah Bless Penoliar! 👋</h1>
 
 <h3 align="center">
   Aspiring IT Professional | Programmer | Database Enthusiast
