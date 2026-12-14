@@ -3,6 +3,16 @@
 
 ### 💻 Aspiring IT Professional | Programmer | Database Enthusiast
 
+<p align="center">
+  <img src="./profile.jpg" width="180" style="border-radius: 50%;" alt="Juan Dela Cruz">
+</p>
+
+<h1 align="center">Hi there, I'm Juan Dela Cruz! 👋</h1>
+
+<h3 align="center">
+  Aspiring IT Professional | Programmer | Database Enthusiast
+</h3>
+
 Welcome to my GitHub profile!
 
 I'm **Miah Bless Penoliar**, an aspiring IT professional with a flair for coding and database management. I enjoy tackling complex problems, exploring new technologies, and crafting elegant solutions. My journey in technology began when I pursued a Bachelor of Science in Information Technology at New Era University.
